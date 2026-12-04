@@ -11,7 +11,7 @@ const PROYECTOS = [                          // Fotos del carrusel (carpeta publ
   { src:'img/proyectos/casa2.jpg', alt:'Proyecto 2: describe aquí la obra' },
   { src:'img/proyectos/casa3.jpg', alt:'Proyecto 3: describe aquí la obra' },
   { src:'img/proyectos/casa4.jpg', alt:'Proyecto 4: describe aquí la obra' },
-  { src:'img/proyectos/casa5.jpg', alt:'Proyecto 5: describe aquí la obra' }
+  { src:'img/proyectos/casa6.jpg', alt:'Proyecto 5: describe aquí la obra' }
 ];
 /* ============================================================ */
 
