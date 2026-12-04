@@ -1,0 +1,3 @@
+1) Instala Node.js (nodejs.org). 2) En esta carpeta: npm install   3) npm start   4) Abre http://localhost:3000
+Fotos de proyectos: public/img/proyectos/ y lista PROYECTOS en public/main.js
+Para publicar: subir a un hosting con Node (Render, Railway, VPS) con NODE_ENV=production y HTTPS.

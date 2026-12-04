@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arquitecto Juan Lopez | Diseño y construcción en Nuevo León</title>
+<meta name="description" content="Proyectos de casas diseñados con puntualidad, estructura sólida y presupuesto claro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#inicio">Arquitecto Juan Lopez</a>
+  <nav><a class="hide-sm" href="#proyectos">Proyectos</a><a class="hide-sm" href="#ventajas">Por qué elegirme</a><a href="#contacto" class="btn sm">Cotizar</a></nav>
+</header>
+
+<main>
+<section id="inicio" class="hero">
+  <div class="sticky">
+    <div class="copy">
+      <h1>Arquitecto Juan Lopez</h1>
+      <p class="sub">Tu casa, pieza por pieza.</p>
+      <p>Diseño y construcción en Nuevo León con planeación puntual y estructura firme.</p>
+      <a class="btn" href="#contacto">Cotiza tu proyecto</a>
+    </div>
+    <div id="stage" aria-label="Casa en 3D. Haz clic en una parte para ver su detalle."></div>
+    <div id="labels" aria-hidden="true"></div>
+    <div id="orange" aria-hidden="true"></div>
+    <p class="hint" id="hint">Baja para ensamblar la casa · Toca una parte para ver el plano</p>
+  </div>
+</section>
+
+<section id="proyectos" class="proj" aria-labelledby="ph">
+  <h2 id="ph">Proyectos del Arquitecto Juan Lopez</h2>
+  <ul id="track" class="track"></ul>
+  <div class="ctrl">
+    <button class="btn dark" type="button" id="prev" aria-label="Proyectos anteriores">Anterior</button>
+    <button class="btn dark" type="button" id="next" aria-label="Proyectos siguientes">Siguiente</button>
+    <button class="btn dark ghost" type="button" id="reset">Quitar selección</button>
+  </div>
+</section>
+
+<section id="ventajas" class="adv">
+  <h2>Lo que puedes esperar de mi trabajo</h2>
+  <div class="grid">
+    <article><h3>Puntualidad</h3><p>Calendario de obra por etapas. Lo que se promete en fecha, se entrega en fecha.</p></article>
+    <article><h3>Buena estructura</h3><p>Cálculo y materiales revisados antes de colar. Una casa que dura décadas.</p></article>
+    <article><h3>Presupuesto claro</h3><p>Costos desglosados desde el inicio, sin sorpresas a mitad de obra.</p></article>
+    <article><h3>Diseño a medida</h3><p>Tu terreno, tu familia y tu presupuesto definen el plano, no una plantilla.</p></article>
+  </div>
+</section>
+
+<section id="confianza" class="trust">
+  <h2>Confía en un arquitecto que cumple</h2>
+  <p>El Arquitecto Juan Lopez es un profesional de primer nivel: su trabajo habla por él. Cada obra que firma se distingue por su estructura sólida, su cuidado en los detalles y por entregarse a tiempo. Revisa sus proyectos y compruébalo: tu casa estará en buenas manos.</p>
+  <a class="btn" href="#contacto">Hablemos de tu proyecto</a>
+</section>
+
+<section id="contacto" class="contact">
+  <div>
+    <h2>Cuéntame sobre tu proyecto</h2>
+    <p>Al enviar, se abre WhatsApp con tu mensaje listo para mandarlo.</p>
+    <div class="fb">
+      <h3>¿Prefieres Facebook?</h3>
+      <p>Escríbele directamente al perfil del arquitecto.</p>
+      <a class="btn" href="https://www.facebook.com/?locale=es_LA" target="_blank" rel="noopener noreferrer">Ir a su perfil de Facebook</a>
+    </div>
+  </div>
+  <form id="form" novalidate>
+    <label>Nombre<input name="nombre" required minlength="2" maxlength="60" autocomplete="name"></label>
+    <label>Tipo de proyecto
+      <select name="tipo"><option>Casa nueva</option><option>Remodelación</option><option>Ampliación</option><option>Planos y permisos</option></select>
+    </label>
+    <label>Mensaje<textarea name="msg" rows="4" required minlength="10" maxlength="600" placeholder="Ubicación del terreno, metros, presupuesto aproximado..."></textarea></label>
+    <div class="trap" aria-hidden="true"><label>No llenar<input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <button class="btn" type="submit">Enviar por WhatsApp</button>
+    <p id="status" role="status"></p>
+  </form>
+</section>
+</main>
+<footer>© Arquitecto Juan Lopez · Nuevo León, México</footer>
+
+<dialog id="modal">
+  <button class="x" id="close" aria-label="Cerrar">✕</button>
+  <h3 id="mt"></h3><p id="md"></p>
+  <img id="mi" alt="">
+</dialog>
+
+<script src="vendor/three.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
