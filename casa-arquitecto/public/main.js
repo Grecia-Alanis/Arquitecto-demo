@@ -192,6 +192,13 @@ PROYECTOS.forEach(pr => {
   b.appendChild(im); b.addEventListener('click', () => select(b)); li.appendChild(b); track.appendChild(li);
 });
 const slide = dir => track.scrollBy({ left: dir * track.clientWidth * .8, behavior: reduce ? 'auto' : 'smooth' });
+// En celular (sin cursor) se colorea sola la foto que queda a la vista
+if (matchMedia('(hover: none)').matches) {
+  const io = new IntersectionObserver(es => es.forEach(en => {
+    if (en.isIntersecting) { selBtn = en.target; track.querySelectorAll('.card').forEach(c => c.setAttribute('aria-pressed', String(c === selBtn))); }
+  }), { root: track, threshold: .6 });
+  track.querySelectorAll('.card').forEach(c => io.observe(c));
+}
 $('#prev').onclick = () => slide(-1); $('#next').onclick = () => slide(1);
 $('#reset').onclick = () => { selBtn = null; track.querySelectorAll('.card').forEach(c => c.setAttribute('aria-pressed', 'false')); };
 

@@ -35,7 +35,7 @@ dialog img{width:100%;display:none;border:1px solid var(--grid)}.x{float:right;b
 
 /* ---- v2 ---- */
 .hide-sm{display:inline}
-.hero{height:520vh}
+.hero{height:260vh}
 .copy h1{font-size:clamp(2.4rem,10.5vw,5.5rem);line-height:.98;letter-spacing:-.05em;margin:0 0 .6rem;max-width:9ch}
 .copy .sub{color:var(--tx);font-weight:700;font-size:clamp(1rem,3.4vw,1.4rem);margin:0 0 .5rem}
 #orange{position:absolute;inset:0;background:var(--ac);z-index:6;pointer-events:none;clip-path:circle(0px at 50% 50%)}
@@ -48,7 +48,8 @@ dialog img{width:100%;display:none;border:1px solid var(--grid)}.x{float:right;b
 .card .ph{position:absolute;inset:0;display:grid;place-items:center;padding:1rem;text-align:center;color:#f4f0e8;font-size:.8rem}
 .card:focus-visible{outline:3px solid #f4f0e8;outline-offset:-6px}
 .card:focus-visible img,.card[aria-pressed=true] img{filter:grayscale(0)}
-@media(hover:hover){.card:hover img{filter:grayscale(0)}}
+@media(hover:hover){.card:hover img{filter:grayscale(0%)}}
+.card:focus-visible img,.card[aria-pressed=true] img,.card.is-active img{filter:grayscale(0)}
 .ctrl{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 1.5rem 0}
 .btn.dark{background:var(--bg);color:var(--ac)}.btn.dark.ghost{background:transparent;color:var(--bg);border:1.5px solid var(--bg)}
 .proj :focus-visible{outline-color:var(--bg)}.proj .card:focus-visible{outline-color:#f4f0e8}
@@ -60,3 +61,11 @@ dialog img{width:100%;display:none;border:1px solid var(--grid)}.x{float:right;b
 @media(prefers-reduced-motion:reduce){.card img{transition:none}html{scroll-behavior:auto}}
 @media(max-width:768px){.hide-sm{display:none}.copy .sub{margin-bottom:0}}
 @media(max-width:768px){.copy p.sub{display:block}}
+.intro-trayectoria {
+  max-width: 680px;
+  margin: 0.75rem auto 1.5rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: inherit;
+  opacity: 0.9;
+}
